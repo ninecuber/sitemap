@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+      xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
+            http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
+<!-- created with Free Online Sitemap Generator www.xml-sitemaps.com -->
+
+
+<url>
+  <loc>https://fushigi-translations.blogspot.com/</loc>
+  <lastmod>2025-07-27T11:28:56+00:00</lastmod>
+  <priority>1.00</priority>
+</url>
+<url>
+  <loc>https://fushigi-translations.blogspot.com/p/artists.html</loc>
+  <lastmod>2025-07-27T11:28:56+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://fushigi-translations.blogspot.com/2025/04/mimosa-single-cover.html</loc>
+  <lastmod>2025-07-27T11:28:56+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://fushigi-translations.blogspot.com/2019/08/mai-kuraki-jump-jump-translation.html</loc>
+  <lastmod>2025-07-27T11:28:56+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://fushigi-translations.blogspot.com/2018/10/mai-kuraki-hanakotoba-translation.html</loc>
+  <lastmod>2025-07-27T11:28:56+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://fushigi-translations.blogspot.com/2012/08/mai-kuraki-koi-ni-koishite-translation.html</loc>
+  <lastmod>2025-07-27T11:28:56+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://fushigi-translations.blogspot.com/2010/11/mai-kuraki-tomorrow-is-last-time-lyrics.html</loc>
+  <lastmod>2025-07-27T11:28:56+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://fushigi-translations.blogspot.com/2000/03/mai-kuraki-stay-by-my-side-translation.html</loc>
+  <lastmod>2025-07-27T11:28:56+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://fushigi-translations.blogspot.com/1999/12/mai-kuraki-love-day-after-tomorrow.html</loc>
+  <lastmod>2025-07-27T11:28:56+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://fushigi-translations.blogspot.com/1999/10/mai-k-baby-i-like-lyrics.html</loc>
+  <lastmod>2025-07-27T11:28:56+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://fushigi-translations.blogspot.com/1999/01/ayumi-hamasaki-song-for-translation.html</loc>
+  <lastmod>2025-07-27T11:28:56+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://fushigi-translations.blogspot.com/1998/10/tomomi-kahara-daily-news-translation.html</loc>
+  <lastmod>2025-07-27T11:28:56+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://fushigi-translations.blogspot.com/1998/04/ayumi-hamasaki-friend-translation.html</loc>
+  <lastmod>2025-07-27T11:28:56+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://fushigi-translations.blogspot.com/1995/12/ayumi-gut-it-pez-translation.html</loc>
+  <lastmod>2025-07-27T11:28:56+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://fushigi-translations.blogspot.com/2025/04/ayumi%20limit%20translation.html</loc>
+  <lastmod>2025-07-27T11:28:56+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://fushigi-translations.blogspot.com/2025/04/</loc>
+  <lastmod>2025-07-27T11:28:56+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://fushigi-translations.blogspot.com/2019/08/</loc>
+  <lastmod>2025-07-27T11:28:56+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://fushigi-translations.blogspot.com/2018/10/</loc>
+  <lastmod>2025-07-27T11:28:56+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://fushigi-translations.blogspot.com/2012/08/</loc>
+  <lastmod>2025-07-27T11:28:56+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://fushigi-translations.blogspot.com/2010/11/</loc>
+  <lastmod>2025-07-27T11:28:56+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://fushigi-translations.blogspot.com/2000/03/</loc>
+  <lastmod>2025-07-27T11:28:56+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://fushigi-translations.blogspot.com/1999/12/</loc>
+  <lastmod>2025-07-27T11:28:56+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://fushigi-translations.blogspot.com/1999/10/</loc>
+  <lastmod>2025-07-27T11:28:56+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://fushigi-translations.blogspot.com/1999/01/</loc>
+  <lastmod>2025-07-27T11:28:56+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://fushigi-translations.blogspot.com/1998/10/</loc>
+  <lastmod>2025-07-27T11:28:56+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://fushigi-translations.blogspot.com/1998/04/</loc>
+  <lastmod>2025-07-27T11:28:56+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://fushigi-translations.blogspot.com/1995/12/</loc>
+  <lastmod>2025-07-27T11:28:56+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://fushigi-translations.blogspot.com/1995/10/</loc>
+  <lastmod>2025-07-27T11:28:56+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://fushigi-translations.blogspot.com/1995/09/</loc>
+  <lastmod>2025-07-27T11:28:56+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://fushigi-translations.blogspot.com/p/hamasaki-ayumi.html</loc>
+  <lastmod>2025-07-27T11:28:56+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://fushigi-translations.blogspot.com/p/kahara-tomomi.html</loc>
+  <lastmod>2025-07-27T11:28:56+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://fushigi-translations.blogspot.com/p/kuraki-mai-translations-here-are-kuraki.html</loc>
+  <lastmod>2025-07-27T11:28:56+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://fushigi-translations.blogspot.com/1995/09/ayumi-nothing-from-nothing-translation.html</loc>
+  <lastmod>2025-07-27T11:28:56+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://fushigi-translations.blogspot.com/1995/10/tomomi-kahara-i-believe-translation.html</loc>
+  <lastmod>2025-07-27T11:28:56+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://fushigi-translations.blogspot.com/1995/09/ayumi-paper-doll-translation.html</loc>
+  <lastmod>2025-07-27T11:28:56+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://fushigi-translations.blogspot.com/1995/09/tomomi-kahara-keep-yourself-alive.html</loc>
+  <lastmod>2025-07-27T11:28:56+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://fushigi-translations.blogspot.com/1995/09/ayumi-paper-doll-translation.html?m=1</loc>
+  <lastmod>2025-07-27T11:28:56+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://fushigi-translations.blogspot.com/1999/01/ayumi-hamasaki-song-for-translation.html?m=1</loc>
+  <lastmod>2025-07-27T11:28:56+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://fushigi-translations.blogspot.com/1999/12/mai-kuraki-love-day-after-tomorrow.html?m=1</loc>
+  <lastmod>2025-07-27T11:28:56+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://fushigi-translations.blogspot.com/2010/11/mai-kuraki-tomorrow-is-last-time-lyrics.html?m=1</loc>
+  <lastmod>2025-07-27T11:28:56+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://fushigi-translations.blogspot.com/2012/08/mai-kuraki-koi-ni-koishite-translation.html?m=1</loc>
+  <lastmod>2025-07-27T11:28:56+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://fushigi-translations.blogspot.com/2018/10/mai-kuraki-hanakotoba-translation.html?m=1</loc>
+  <lastmod>2025-07-27T11:28:56+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://fushigi-translations.blogspot.com/1999/10/mai-k-baby-i-like-lyrics.html?m=1</loc>
+  <lastmod>2025-07-27T11:28:56+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+
+
+</urlset>
